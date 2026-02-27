@@ -24,7 +24,6 @@
   <link rel="icon" href="assets/img/favicon.png" />
   <link rel="apple-touch-icon" href="assets/img/favicon.png" />
 
-  <!-- Fonts (optional, safe to remove if self-hosting fonts) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -52,17 +51,18 @@
 
         <div class="nav-panel">
           <ul class="nav-links">
-            <li><a href="#services" data-i18n="navServices">Services</a></li>
-            <li><a href="#audience" data-i18n="navAudience">Who it’s for</a></li>
-            <li><a href="#why" data-i18n="navWhy">Why us</a></li>
+            <li><a href="#about" data-i18n="navAbout">About Us</a></li>
+            <li><a href="#services" data-i18n="navServices">Our Services</a></li>
+            <li><a href="#why" data-i18n="navWhy">Why Us</a></li>
             <li><a href="#testimonials" data-i18n="navTestimonials">Testimonials</a></li>
-            <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+            <li><a href="#contact" data-i18n="navContact">Contact Us</a></li>
           </ul>
 
           <div class="nav-actions">
             <div class="lang-switch" role="group" aria-label="Language switch">
               <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
               <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+              <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
             </div>
 
             <a class="btn btn-ghost" href="https://forms.gle/REPLACE_ME" target="_blank" rel="noopener" data-i18n="ctaContact">Contact</a>
@@ -110,6 +110,41 @@
             <img class="map map-world" src="assets/img/china-map.png" alt="" />
             <div class="map-glow"></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 data-i18n="aboutTitle">About Us</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy" data-reveal>
+            <p data-i18n="aboutP1">With over 20 years of experience, Chinese Language Institute has welcomed students from diverse cultures, age groups, and professional paths — all united by a desire to learn in a way that feels natural and fun.</p>
+            <p data-i18n="aboutP2">Our classrooms (whether online or in-person) are built on a simple belief: Learning Chinese can be a fun experience! Our lessons are interactive, full of energy, and paced with encouragement. We laugh together, learn together, and create a space where speaking up is always celebrated.</p>
+            <p data-i18n="aboutP3">We bring the language to life by weaving in cultural stories, modern context, and real-world situations. From traditional history to today's China, each class connects you to the bigger picture.</p>
+            <p data-i18n="aboutP4" class="about-highlight">At the Chinese Language Institute, you're not just studying Chinese. You're stepping into a rich, rewarding experience — you'll enjoy every step along the way.</p>
+          </div>
+          <div class="about-stats" data-reveal>
+            <div class="stat-card">
+              <span class="stat-num">20+</span>
+              <span class="stat-label" data-i18n="stat1Label">Years of Experience</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">🌍</span>
+              <span class="stat-label" data-i18n="stat2Label">Students from Diverse Cultures</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">🎓</span>
+              <span class="stat-label" data-i18n="stat3Label">All Ages & Levels</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">😊</span>
+              <span class="stat-label" data-i18n="stat4Label">Fun, Interactive Learning</span>
+            </div>
           </div>
         </div>
       </div>
@@ -119,46 +154,138 @@
     <section class="section" id="services">
       <div class="container">
         <div class="section-head" data-reveal>
-          <h2 data-i18n="servicesTitle">Services</h2>
-          <p data-i18n="servicesSubtitle">Clear offerings, flexible delivery—built for global students and international work.</p>
+          <h2 data-i18n="servicesTitle">Our Services</h2>
+          <p data-i18n="servicesSubtitle">At Chinese Language Institute, our services are designed to make learning Chinese effective, practical, and fun. Whether you are learning for work, study, travel, or personal interest, we offer flexible options to suit different goals, schedules, and learning styles.</p>
         </div>
 
-        <div class="cards grid-3">
+        <h3 class="services-sub-heading" data-i18n="coursesHeading" data-reveal>Our Courses</h3>
+
+        <div class="cards grid-3" style="margin-bottom:48px;">
           <article class="card" data-reveal>
-            <img class="card-img" src="assets/img/class.jpg" alt="Chinese classes" />
+            <div class="card-color-bar bar-beginner"></div>
             <div class="card-body">
-              <h3 data-i18n="svc1Title">Chinese classes (adults & kids)</h3>
-              <p data-i18n="svc1Body">Structured lessons with practical speaking, listening, reading, and writing.</p>
+              <div class="card-level-badge" data-i18n="svc1Badge">Beginner</div>
+              <h3 data-i18n="svc1Title">Beginner Chinese</h3>
+              <p class="card-sub" data-i18n="svc1Sub">No Experience Required</p>
+              <p data-i18n="svc1Body">Perfect for students with no prior knowledge of Chinese.</p>
+              <p class="learn-label" data-i18n="learnLabel">You will learn:</p>
               <ul class="list">
-                <li data-i18n="svc1Li1">Individuals or small groups</li>
-                <li data-i18n="svc1Li2">Online or in-person (location dependent)</li>
-                <li data-i18n="svc1Li3">Tailored level and pace</li>
+                <li data-i18n="svc1Li1">Pinyin and correct pronunciation</li>
+                <li data-i18n="svc1Li2">Basic sentence structures</li>
+                <li data-i18n="svc1Li3">Everyday vocabulary and expressions</li>
+                <li data-i18n="svc1Li4">Simple conversations for daily life</li>
               </ul>
+              <div class="outcome-box">
+                <span class="outcome-label" data-i18n="outcomeLabel">Outcome:</span>
+                <span data-i18n="svc1Outcome">You will be able to introduce yourself, ask simple questions, and understand basic spoken Chinese.</span>
+              </div>
             </div>
           </article>
 
           <article class="card" data-reveal>
-            <img class="card-img" src="assets/img/translate.jpg" alt="Translation services" />
+            <div class="card-color-bar bar-intermediate"></div>
             <div class="card-body">
-              <h3 data-i18n="svc2Title">Translation services</h3>
-              <p data-i18n="svc2Body">Accurate translations that preserve meaning, tone, and cultural context.</p>
+              <div class="card-level-badge badge-intermediate" data-i18n="svc2Badge">Intermediate</div>
+              <h3 data-i18n="svc2Title">Intermediate Chinese</h3>
+              <p class="card-sub" data-i18n="svc2Sub">For learners ready to improve fluency</p>
+              <p data-i18n="svc2Body">For learners who already know basic Chinese and want to improve fluency.</p>
+              <p class="learn-label" data-i18n="learnLabel">You will learn:</p>
               <ul class="list">
-                <li data-i18n="svc2Li1">Documents and business content</li>
-                <li data-i18n="svc2Li2">Marketing and web copy</li>
-                <li data-i18n="svc2Li3">Fast, quality-focused delivery</li>
+                <li data-i18n="svc2Li1">More complex sentence patterns</li>
+                <li data-i18n="svc2Li2">Expanded vocabulary</li>
+                <li data-i18n="svc2Li3">Listening and speaking practice</li>
+                <li data-i18n="svc2Li4">Reading and writing basic characters</li>
               </ul>
+              <div class="outcome-box">
+                <span class="outcome-label" data-i18n="outcomeLabel">Outcome:</span>
+                <span data-i18n="svc2Outcome">You will communicate more confidently and understand longer conversations.</span>
+              </div>
             </div>
           </article>
 
           <article class="card" data-reveal>
-            <img class="card-img" src="assets/img/Interpreting.jpg" alt="Interpretation services" />
+            <div class="card-color-bar bar-advanced"></div>
             <div class="card-body">
-              <h3 data-i18n="svc3Title">Interpretation services</h3>
-              <p data-i18n="svc3Body">Professional interpretation for meetings, calls, and events.</p>
+              <div class="card-level-badge badge-advanced" data-i18n="svc3Badge">Advanced</div>
+              <h3 data-i18n="svc3Title">Advanced Chinese</h3>
+              <p class="card-sub" data-i18n="svc3Sub">For advanced learners & professionals</p>
+              <p data-i18n="svc3Body">Designed for advanced learners, professionals, or heritage speakers.</p>
+              <p class="learn-label" data-i18n="learnLabel">You will learn:</p>
               <ul class="list">
-                <li data-i18n="svc3Li1">Remote or on-site (location dependent)</li>
-                <li data-i18n="svc3Li2">Business, travel, and personal contexts</li>
-                <li data-i18n="svc3Li3">Clear communication, low friction</li>
+                <li data-i18n="svc3Li1">Advanced grammar and expressions</li>
+                <li data-i18n="svc3Li2">Formal and professional language</li>
+                <li data-i18n="svc3Li3">Presentation and discussion skills</li>
+                <li data-i18n="svc3Li4">Cultural nuance and communication styles</li>
+              </ul>
+              <div class="outcome-box">
+                <span class="outcome-label" data-i18n="outcomeLabel">Outcome:</span>
+                <span data-i18n="svc3Outcome">You will communicate naturally and confidently in professional and social settings.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card-color-bar bar-business"></div>
+            <div class="card-body">
+              <div class="card-level-badge badge-business" data-i18n="svc4Badge">Business</div>
+              <h3 data-i18n="svc4Title">Business Chinese</h3>
+              <p class="card-sub" data-i18n="svc4Sub">Ideal for professionals working with China</p>
+              <p data-i18n="svc4Body">Ideal for professionals working with Chinese clients or companies.</p>
+              <p class="learn-label" data-i18n="focusLabel">Focus areas:</p>
+              <ul class="list">
+                <li data-i18n="svc4Li1">Business communication and etiquette</li>
+                <li data-i18n="svc4Li2">Industry-specific vocabulary</li>
+                <li data-i18n="svc4Li3">Meetings, negotiations, and emails</li>
+                <li data-i18n="svc4Li4">Cross-cultural communication skills</li>
+              </ul>
+              <div class="outcome-box">
+                <span class="outcome-label" data-i18n="outcomeLabel">Outcome:</span>
+                <span data-i18n="svc4Outcome">You will communicate effectively and professionally in Chinese business environments.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card-color-bar bar-hsk"></div>
+            <div class="card-body">
+              <div class="card-level-badge badge-hsk" data-i18n="svc5Badge">HSK Prep</div>
+              <h3 data-i18n="svc5Title">HSK Exam Preparation</h3>
+              <p class="card-sub" data-i18n="svc5Sub">Structured preparation for HSK 1–6</p>
+              <p data-i18n="svc5Body">Structured preparation for HSK Levels 1–6.</p>
+              <p class="learn-label" data-i18n="learnLabel">You will learn:</p>
+              <ul class="list">
+                <li data-i18n="svc5Li1">Exam strategies and practice tests</li>
+                <li data-i18n="svc5Li2">Vocabulary and grammar review</li>
+                <li data-i18n="svc5Li3">Listening, reading, and writing support</li>
+                <li data-i18n="svc5Li4">Personalized feedback</li>
+              </ul>
+              <div class="outcome-box">
+                <span class="outcome-label" data-i18n="outcomeLabel">Outcome:</span>
+                <span data-i18n="svc5Outcome">Improved exam confidence and higher pass rates.</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Spacer card or translation -->
+          <article class="card card-services-extra" data-reveal>
+            <div class="card-color-bar bar-translation"></div>
+            <div class="card-body">
+              <div class="card-level-badge badge-translation" data-i18n="svc6Badge">Translation</div>
+              <h3 data-i18n="svc6Title">Translation Services</h3>
+              <p data-i18n="svc6Body">Accurate translations that preserve meaning, tone, and cultural context.</p>
+              <ul class="list">
+                <li data-i18n="svc6Li1">Documents and business content</li>
+                <li data-i18n="svc6Li2">Marketing and web copy</li>
+                <li data-i18n="svc6Li3">Fast, quality-focused delivery</li>
+              </ul>
+              <div class="card-color-bar bar-interpretation" style="margin-top:18px; border-radius:8px;"></div>
+              <div class="card-level-badge badge-interpretation" style="margin-top:10px;" data-i18n="svc7Badge">Interpretation</div>
+              <h3 data-i18n="svc7Title">Interpretation Services</h3>
+              <p data-i18n="svc7Body">Professional interpretation for meetings, calls, and events.</p>
+              <ul class="list">
+                <li data-i18n="svc7Li1">Remote or on-site (location dependent)</li>
+                <li data-i18n="svc7Li2">Business, travel, and personal contexts</li>
+                <li data-i18n="svc7Li3">Clear communication, low friction</li>
               </ul>
             </div>
           </article>
@@ -168,40 +295,56 @@
 
 
     <!-- Why us -->
-    <section class="section" id="why">
+    <section class="section section-alt" id="why">
       <div class="container">
         <div class="section-head" data-reveal>
-          <h2 data-i18n="whyTitle">Why choose us</h2>
-          <p data-i18n="whySubtitle">Premium teaching quality, flexible delivery, and a clean process—from first message to results.</p>
+          <h2 data-i18n="whyTitle">Why Choose Us</h2>
+          <p data-i18n="whySubtitle">Premium teaching quality, flexible delivery, and a clean process — from first message to results.</p>
         </div>
 
         <div class="why-grid">
           <div class="feature" data-reveal>
-            <h3 data-i18n="why1Title">Tailored learning</h3>
-            <p data-i18n="why1Body">We match your level and goal, then build a plan you can follow with clarity.</p>
+            <h3 data-i18n="why1Title">Experienced Native & Multi-lingual Teachers</h3>
+            <p data-i18n="why1Body">Learn authentic Mandarin with clear explanations in English when needed.</p>
           </div>
           <div class="feature" data-reveal>
-            <h3 data-i18n="why2Title">Flexible format</h3>
-            <p data-i18n="why2Body">Online-first by default, with in-person options when location makes it practical.</p>
+            <h3 data-i18n="why2Title">Small Group & One-on-One Classes</h3>
+            <p data-i18n="why2Body">Personal attention and faster progress — tailored to how you learn best.</p>
           </div>
           <div class="feature" data-reveal>
-            <h3 data-i18n="why3Title">Professional language services</h3>
-            <p data-i18n="why3Body">Translation and interpretation delivered with accuracy, confidentiality, and care.</p>
+            <h3 data-i18n="why3Title">Practical, Real-Life Chinese</h3>
+            <p data-i18n="why3Body">Everyday conversation, pronunciation, and listening skills — not just textbook Chinese.</p>
           </div>
           <div class="feature" data-reveal>
-            <h3 data-i18n="why4Title">Simple workflow</h3>
-            <p data-i18n="why4Body">Contact → schedule → confirm → payment handled after confirmation, depending on currency.</p>
+            <h3 data-i18n="why4Title">Flexible Learning Options</h3>
+            <p data-i18n="why4Body">Online and in-person lessons available — wherever you are in the world.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <h3 data-i18n="why5Title">Cultural Understanding</h3>
+            <p data-i18n="why5Body">Learn not only the language, but also Chinese culture and etiquette — the full picture.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <h3 data-i18n="why6Title">Tailored Learning Plans</h3>
+            <p data-i18n="why6Body">Plans built around your level and goal — from complete beginner to professional fluency.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <h3 data-i18n="why7Title">Professional Language Services</h3>
+            <p data-i18n="why7Body">Accurate, confidential, and caring translation & interpretation for all your needs.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <h3 data-i18n="why8Title">Simple Workflow</h3>
+            <p data-i18n="why8Body">A clear process from contact to confirmation — no confusion, just results.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- How it works -->
-    <section class="section section-alt" id="how">
+    <section class="section" id="how">
       <div class="container">
         <div class="section-head" data-reveal>
-          <h2 data-i18n="howTitle">How it works</h2>
-          <p data-i18n="howSubtitle">A straightforward, premium process—built for international students and clients.</p>
+          <h2 data-i18n="howTitle">How It Works</h2>
+          <p data-i18n="howSubtitle">A straightforward, premium process — built for international students and clients.</p>
         </div>
 
         <ol class="steps">
@@ -216,13 +359,13 @@
             <span class="step-num">02</span>
             <div class="step-body">
               <h3 data-i18n="how2Title">Schedule</h3>
-              <p data-i18n="how2Body">We agree on a time or delivery plan that fits both sides—globally friendly.</p>
+              <p data-i18n="how2Body">We agree on a time or delivery plan that fits both sides — globally friendly.</p>
             </div>
           </li>
           <li class="step" data-reveal>
             <span class="step-num">03</span>
             <div class="step-body">
-              <h3 data-i18n="how3Title">Payment after confirmation</h3>
+              <h3 data-i18n="how3Title">Confirm & Pay</h3>
               <p data-i18n="how3Body">Payment is arranged after confirmation, depending on currency and method.</p>
             </div>
           </li>
@@ -236,7 +379,7 @@
     </section>
 
     <!-- Testimonials -->
-    <section class="section" id="testimonials">
+    <section class="section section-alt" id="testimonials">
       <div class="container">
         <div class="section-head" data-reveal>
           <h2 data-i18n="testTitle">Testimonials</h2>
@@ -248,12 +391,12 @@
             <div class="test-head">
               <img class="avatar" src="assets/img/avatar-1.jpeg" alt="Client avatar" />
               <div>
-                <figcaption class="test-name" data-i18n="t1Name">Anass. A.</figcaption>
+                <figcaption class="test-name" data-i18n="t1Name">L. M.</figcaption>
                 <div class="test-role" data-i18n="t1Role">Adult learner</div>
               </div>
             </div>
             <blockquote class="test-quote" data-i18n="t1Quote">
-              “Clear structure, calm pace, and strong progress. The process feels premium and professional.”
+              "Clear structure, calm pace, and strong progress. The process feels premium and professional."
             </blockquote>
           </figure>
 
@@ -266,7 +409,7 @@
               </div>
             </div>
             <blockquote class="test-quote" data-i18n="t2Quote">
-              “Translation quality was accurate and culturally aware. Delivery was smooth and reliable.”
+              "Translation quality was accurate and culturally aware. Delivery was smooth and reliable."
             </blockquote>
           </figure>
 
@@ -279,7 +422,7 @@
               </div>
             </div>
             <blockquote class="test-quote" data-i18n="t3Quote">
-              “My child stays consistent because lessons are structured and supportive. We’ve seen real improvement.”
+              "My child stays consistent because lessons are structured and supportive. We've seen real improvement."
             </blockquote>
           </figure>
         </div>
@@ -287,12 +430,12 @@
     </section>
 
     <!-- Contact -->
-    <section class="section section-alt" id="contact">
+    <section class="section" id="contact">
       <div class="container contact-grid">
         <div class="contact-copy" data-reveal>
-          <h2 data-i18n="contactTitle">Contact</h2>
+          <h2 data-i18n="contactTitle">Contact Us</h2>
           <p data-i18n="contactSubtitle">
-            Reach out anytime. We operate globally—online-first—with in-person support when location allows.
+            Reach out anytime. We operate globally — online-first — with in-person support when location allows.
           </p>
 
           <div class="contact-box">
@@ -314,7 +457,7 @@
         <div class="contact-side" data-reveal>
           <div class="contact-card">
             <h3 data-i18n="contactCardTitle">Prefer to book first?</h3>
-            <p data-i18n="contactCardBody">Choose a time that fits. We’ll confirm details and handle payment after confirmation.</p>
+            <p data-i18n="contactCardBody">Choose a time that fits. We'll confirm details and handle payment after confirmation.</p>
             <a class="btn btn-ghost" href="https://youcanbook.me/REPLACE_ME" target="_blank" rel="noopener" data-i18n="contactBookBtn">Book a Class</a>
           </div>
         </div>
@@ -337,19 +480,21 @@
       </div>
 
       <div class="footer-links">
-        <a href="#services" data-i18n="navServices">Services</a>
-        <a href="#audience" data-i18n="navAudience">Who it’s for</a>
-        <a href="#why" data-i18n="navWhy">Why us</a>
-        <a href="#contact" data-i18n="navContact">Contact</a>
+        <a href="#about" data-i18n="navAbout">About Us</a>
+        <a href="#services" data-i18n="navServices">Our Services</a>
+        <a href="#why" data-i18n="navWhy">Why Us</a>
+        <a href="#contact" data-i18n="navContact">Contact Us</a>
       </div>
 
       <div class="footer-actions">
         <div class="lang-switch" role="group" aria-label="Language switch">
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
           <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
         </div>
 
         <div class="social">
+          <a href="https://www.facebook.com/REPLACE_FACEBOOK_PAGE" target="_blank" rel="noopener" aria-label="Facebook" class="social-link">FB</a>
           <a href="#" aria-label="Instagram" class="social-link">IG</a>
           <a href="#" aria-label="LinkedIn" class="social-link">IN</a>
           <a href="#" aria-label="YouTube" class="social-link">YT</a>
